@@ -15,3 +15,6 @@ Wir könnten manuelle Preisrecherche in den Märkten durchführen, vielleicht k�
 Die Märkte haben keine öffentlichen APIs und web scraping ist nicht erlaubt.
 
 #### Was wollen wir tun, um das MVP zu erreichen?
+##### Features des MVP definieren
+Siehe 
+##### MVP implementieren
