@@ -16,5 +16,5 @@ Die Märkte haben keine öffentlichen APIs und web scraping ist nicht erlaubt.
 
 #### Was wollen wir tun, um das MVP zu erreichen?
 ##### Features des MVP definieren
-Siehe 
+Wir wollen eine [[Feature‐Umfrage]] starten.
 ##### MVP implementieren
